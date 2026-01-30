@@ -1,0 +1,6 @@
+@Practico_ExamP1_AllanM_HostAddress = http://localhost:5150
+
+GET {{Practico_ExamP1_AllanM_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
